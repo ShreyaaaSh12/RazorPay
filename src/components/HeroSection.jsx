@@ -14,7 +14,7 @@ function HeroSection(){
                     <img src="./hero-illustration.jpg" alt="Img" className="max-w-170" />
                 </div>
              </div>
-             <div className="absolute left-0 right-0 w-[101%]">
+             <div className="absolute left-0 right-0 w-[101%] overflow-hidden">
                 <img src="hero-shape.svg" alt="" className="w-full object-fill scale-x-100" />
              </div>
         </section>
