@@ -1,10 +1,11 @@
 import { Check } from 'lucide-react'
+import { ChevronRight } from 'lucide-react'
 
 function FeatureSection(){
     return(
         <section className="relative mt-[190px] overflow-hidden">
             <img src="./feature-section1-dottedrows.png" alt="Img" loading="lazy" width="233px" height="167px" className="absolute -top-[8rem] left-[10rem] inline-block -z-10" />
-            <img src="./feature-section1-dottedrows.png" alt="Img" loading="lazy" width="233px" height="167px" className="absolute top-[3rem] right-10 inline-block rotate-180" />
+            <img src="./feature-section1-dottedrows.png" alt="Img" loading="lazy" width="233px" height="167px" className="absolute top-[3rem] right-8 inline-block rotate-180" />
 
             <div className="relative w-11/12 max-w-[1080px] mx-auto pt-4">
                 <h1 className="font-extrabold font-mullish text-center text-2xl leading-[1.2]">Accept Payments with Razorpay Payment Suite</h1>
@@ -41,11 +42,11 @@ function FeatureSection(){
                                 <span>In-depth Reporting and Insights</span>
                             </li>
                         </ul>
-                        <div>
-                            <button>Sign Up Now</button>
-                            <div>
-                                <a href="">Know More</a>
-                                <img src="" alt="" />
+                        <div class="flex items-center gap-4">
+                            <button className="font-mullish font-extrabold px-3 py-5 bg-lightBlue text-white rounded-md hover:bg-lightBlue500 transition-all duration-200">Sign Up Now →</button>
+                            <div className="cursor-pointer flex items-center group">
+                                <a href="" className="font-extrabold font-mullish text-lightBlue500 group-hover:text-grayBlue transition-all duration-200">Know More</a>
+                                <ChevronRight className='text-lightBlue500 h-5 w-5  group-hover:text-grayBlue transition-all duration-200' />
                             </div>
                         </div>
                     </div>
