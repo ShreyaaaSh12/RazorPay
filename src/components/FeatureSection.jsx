@@ -12,11 +12,11 @@ function FeatureSection(){
                 <div className="w-6 h-1 bg-greenLight mx-auto mt-6"></div>
 
                 <div className="w-full bg-white flex rounded-md relative p-10 py-12 min-h-[520px] border-gray-200 border-1 mt-6">
-                    <div className="flex flex-col justify-between items-center w-full">
+                    <div className="flex flex-col justify-between w-full">
                         <h1 className="font-mullish font-extrabold text-[28px] leading-10 max-w-[500px]">Supercharge your business with the all‑powerful
                              <span className="text-lightBlue"> Payment Gateway</span>
                         </h1>
-                        <ul className="space-y-2">
+                        <ul className="space-y-2 ">
                             <li className="flex items-center font-mullish space-x-2">
                                  <Check className="text-greenLight" size={18} />
                                 <span>100+ Payment Methods</span>

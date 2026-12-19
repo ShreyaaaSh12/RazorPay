@@ -6,6 +6,7 @@ import './App.css'
 import NavBar from'./components/NavBar'
 import HeroSection from './components/HeroSection'
 import FeatureSection from './components/FeatureSection'
+import FeatureSection2 from './components/FeatureSection2'
 
 function App() {
     return (
@@ -13,6 +14,7 @@ function App() {
           <NavBar />
           <HeroSection />
           <FeatureSection />
+          <FeatureSection2 />
         </>
   )
 }
