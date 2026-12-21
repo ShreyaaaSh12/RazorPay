@@ -49,9 +49,121 @@ function FeatureSection2(){
                         <img src="/buisness-banking.png" alt="" loading='lazy' className='w-[1080px]'/>
                     </div>
                 </div>
-
+               </div>
+                           <div className="w-full grid grid-cols-3 max-w-[1080px] mx-auto gap-5 mt-10">
+                <div className="w-full min-h-[15rem] relative cursor-pointer">
+                    <img src="./payment-link-icon.svg" alt="Img" className='absolute bg-lightBlue right-3 top-3 w-12 h-12 rounded-full z-[8] transition-all duration-200' />
+                       <svg
+                      viewBox="0 0 349.32501220703125 225"
+                      xmlns="http://www.w3.org/2000/svg"
+                      preserveAspectRatio="none"
+                      className="stroke-1 stroke-[#818597] h-full w-full absolute z-[9] transition-all duration-200"
+                      style={{strokeOpacity: 0.15}}
+                       >
+                <path
+                      d="m 0 6 
+                  a 6 6 0 0 1 6 -6 
+                  h 250.32501220703125 
+                  a 16 16 0 0 1 11 5 
+                  l 77 77 
+                  a 16 16 0 0 1 5 11 
+                  v 126 
+                  a 6 6 0 0 1 -6 6 
+                  h -337.32501220703125 
+                  a 6 6 0 0 1 -6 -6 
+                  z"
+                      fill="#181c2e"
+                ></path>
+                  </svg>
+                <div className='absolute pl-5 pr-8 py-6 flex w-full h-full flex-col z-[100] justify-between'>
+                    <h1 className="font-mullish font-[1.375rem] font-extrabold text-2xl leading-[1.2] text-white">Payment Links</h1>
+                    <p className='font-mullish mt-4 text-grayText'> Share payment link via an email, SMS, messenger, chatbot etc. and get paid immediately</p>
+                    <div className="flex gap-4 group items-center cursor-pointer mt-6">
+                        <a href="" className='font-mullish font-extrabold text-lightBlue group-hover:text-grayBlue transition-all duration-200'>Know More</a>
+                        <ChevronRight className='text-lightBlue500 h-5 w-5  group-hover:text-grayBlue transition-all duration-200' />
+                    </div>
                 </div>
             </div>
+
+            <div className="w-full min-h-[15rem] relative cursor-pointer">
+                    <img src="./payment-link-icon.svg" alt="Img" className='absolute bg-lightBlue right-3 top-3 w-12 h-12 rounded-full z-[8] transition-all duration-200' />
+                       <svg
+                      viewBox="0 0 349.32501220703125 225"
+                      xmlns="http://www.w3.org/2000/svg"
+                      preserveAspectRatio="none"
+                      className="stroke-1 stroke-[#818597] h-full w-full absolute z-[9] transition-all duration-200"
+                      style={{strokeOpacity: 0.15}}
+                       >
+                <path
+                      d="m 0 6 
+                  a 6 6 0 0 1 6 -6 
+                  h 250.32501220703125 
+                  a 16 16 0 0 1 11 5 
+                  l 77 77 
+                  a 16 16 0 0 1 5 11 
+                  v 126 
+                  a 6 6 0 0 1 -6 6 
+                  h -337.32501220703125 
+                  a 6 6 0 0 1 -6 -6 
+                  z"
+                      fill="#181c2e"
+                ></path>
+                  </svg>
+                <div className='absolute pl-5 pr-8 py-6 flex w-full h-full flex-col z-[100] justify-between'>
+                    <h1 className="font-mullish font-[1.375rem] font-extrabold leading-[1.2] text-2xl text-white">Payment Links</h1>
+                    <p className='font-mullish mt-4 text-grayText'> Share payment link via an email, SMS, messenger, chatbot etc. and get paid immediately</p>
+                    <div className="flex gap-4 group items-center cursor-pointer mt-6">
+                        <a href="" className='font-mullish font-extrabold text-lightBlue group-hover:text-grayBlue transition-all duration-200'>Know More</a>
+                        <ChevronRight className='text-lightBlue500 h-5 w-5  group-hover:text-grayBlue transition-all duration-200' />
+                    </div>
+                </div>
+            </div>
+
+            <div className="w-full min-h-[15rem] relative cursor-pointer">
+                    <img src="./payment-link-icon.svg" alt="Img" className='absolute bg-lightBlue right-3 top-3 w-12 h-12 rounded-full z-[8] transition-all duration-200' />
+                       <svg
+                      viewBox="0 0 349.32501220703125 225"
+                      xmlns="http://www.w3.org/2000/svg"
+                      preserveAspectRatio="none"
+                      className="stroke-1 stroke-[#818597] h-full w-full absolute z-[9] transition-all duration-200"
+                      style={{strokeOpacity: 0.15}}
+                       >
+                <path
+                      d="m 0 6 
+                  a 6 6 0 0 1 6 -6 
+                  h 250.32501220703125 
+                  a 16 16 0 0 1 11 5 
+                  l 77 77 
+                  a 16 16 0 0 1 5 11 
+                  v 126 
+                  a 6 6 0 0 1 -6 6 
+                  h -337.32501220703125 
+                  a 6 6 0 0 1 -6 -6 
+                  z"
+                      fill="#181c2e"
+                ></path>
+                  </svg>
+                <div className='absolute pl-5 pr-8 py-6 flex w-full h-full flex-col z-[100] justify-between'>
+                    <h1 className="font-mullish font-[1.375rem] font-extrabold text-2xl leading-[1.2] text-white">Payment Links</h1>
+                    <p className='font-mullish mt-4 text-grayText'> Share payment link via an email, SMS, messenger, chatbot etc. and get paid immediately</p>
+                    <div className="flex gap-4 mt-6 group items-center cursor-pointer">
+                        <a href="" className='font-mullish font-extrabold text-lightBlue group-hover:text-grayBlue transition-all duration-200'>Know More</a>
+                        <ChevronRight className='text-lightBlue500 h-5 w-5  group-hover:text-grayBlue transition-all duration-200' />
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div className="flex items-center justify-between mt-24 border-slate-400 border-2 mb-24 gap-y-6 relative rounded-md p-8">
+            <p className="font-mullish text-white text-xl"> Check out the live demo to learn how RazorpayX works.
+                <span className='font-extrabold'> No sign-up required!</span>
+            </p>
+            <div className="flex">
+            <button className="font-mullish font-extrabold px-3 py-3.5 bg-lightBlue text-white rounded-md text-left hover:bg-lightBlue500 transition-all duration-200 w-[230px]">Check out the demo</button>
+            <div className="bg-greenLight absolute w-12 h-[55px] text-3xl flex justify-center items-center right-10 z-[100] skew-x-[20deg] text-white font-extrabold">→</div>
+            </div>
+        </div> 
+         </div>
         </div>
     )
 }
