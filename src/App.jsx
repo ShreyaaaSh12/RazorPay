@@ -6,6 +6,7 @@ import FeatureSection2 from './components/FeatureSection2'
 import NewFeatures from './components/NewFeatures'
 import CoreFeatures from './components/CoreFeatures'
 import JoinSection from './components/JoinSection'
+import TestimonialSection from './components/TestimonialSection'
 
 function App() {
     return (
@@ -17,6 +18,7 @@ function App() {
           <NewFeatures />
           <CoreFeatures />
           <JoinSection />
+          <TestimonialSection />
         </div>
   )
 }
