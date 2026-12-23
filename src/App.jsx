@@ -5,17 +5,19 @@ import FeatureSection from './components/FeatureSection'
 import FeatureSection2 from './components/FeatureSection2'
 import NewFeatures from './components/NewFeatures'
 import CoreFeatures from './components/CoreFeatures'
+import JoinSection from './components/JoinSection'
 
 function App() {
     return (
-        <>
+        <div className='overflow-x-hidden'>
           <NavBar />
           <HeroSection />
           <FeatureSection />
           <FeatureSection2 />
           <NewFeatures />
           <CoreFeatures />
-        </>
+          <JoinSection />
+        </div>
   )
 }
 
