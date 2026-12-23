@@ -18,3 +18,16 @@
   --color-deepBlueHead: #162f56;
   --color-gray2: #525a76;
 }
+
+@keyframes moveCompany {
+  0%{
+    top:0%;
+  }
+  100%{
+    top:-50%;
+  }
+}
+
+.animate-move{
+  animation: 10s ease-in-out infinite moveCompany;
+}
