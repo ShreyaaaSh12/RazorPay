@@ -7,6 +7,7 @@ import NewFeatures from './components/NewFeatures'
 import CoreFeatures from './components/CoreFeatures'
 import JoinSection from './components/JoinSection'
 import TestimonialSection from './components/TestimonialSection'
+import CTA from './components/CTA'
 
 function App() {
     return (
@@ -19,6 +20,7 @@ function App() {
           <CoreFeatures />
           <JoinSection />
           <TestimonialSection />
+          <CTA />
         </div>
   )
 }
