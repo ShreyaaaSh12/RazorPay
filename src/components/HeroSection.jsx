@@ -2,7 +2,7 @@
 function HeroSection(){
     return(
         <section className="relative bg-deepBlue">
-             <div className="flex mx-auto w-10/12  items-center justify-center pt-0.5">
+             <div className="flex mx-auto w-10/12  lg:flex-row flex-col items-center justify-center pt-0.5">
                 <div className="flex flex-col gap-10 font-mullish max-w-100 justify-items-end">
                     <h1 className="text-white font-bold text-4xl leading-[1.2] font-mullish">Power your finance, grow your business</h1>
                     <div className="w-6 h-1 bg-greenLight"></div>
