@@ -4,7 +4,7 @@ import React from 'react'
 const Footer = () => {
   return (
     <div style={{background:"linear-gradient( #eef9fe, #edf7ff)"}} className=' w-full'>
-        <div className='w-11/12 max-w-[1200px] px-6 mx-auto items-start grid grid-cols-[4.6fr_2.5fr_2.5fr_2fr] gap-x-8 py-20'>
+        <div className='w-11/12 max-w-[1200px] px-6 mx-auto items-center md:items-start grid-cols-1 xl:grid grid-cols-[4.6fr_2.5fr_2.5fr_2fr] gap-x-8 py-20'>
             <div className='flex flex-col justify-between text-sm text-grayText font-bold font-mullish max-w-[300px]'>
                 <img src="./logo-dark.svg" alt="" loading='lazy' className='h-[24px] w-[120px]'/>
                 <p className='my-4'> Razorpay is the only payments solution in India that allows

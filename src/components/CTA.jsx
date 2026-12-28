@@ -34,7 +34,7 @@ const CTA = () => {
                 <button className='bg-white mt-10 text-lightBlue300 rounded-sm font-bold font-mullish hover:text-lightBlue500 transition-all duration-200 w-[120px] py-3 px-2'>Sign Up →</button>
             </div>
             <div>
-                <img src="./ctaImg.svg" alt="" className='w-[240px] h-[282px]'/>
+                <img src="./ctaImg.svg" alt="" className='hidden lg:block w-[240px] h-[282px]'/>
             </div>
         </div>
 
