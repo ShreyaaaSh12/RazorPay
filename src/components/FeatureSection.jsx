@@ -131,7 +131,7 @@ function FeatureSection(){
             </div>
             </div>
             
-            <div className="w-full grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 max-w-[1080px] mx-auto gap-5 mt-10">
+            <div className="w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 max-w-[1080px] mx-auto gap-5 mt-10">
                 <div className="w-full min-h-[15rem] relative cursor-pointer">
                     <img src="./payment-link-icon.svg" alt="Img" className='absolute bg-lightBlue right-3 top-3 w-12 h-12 rounded-full z-[8] transition-all duration-200' />
                        <svg

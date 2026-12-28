@@ -8,7 +8,7 @@ const TestimonialSection = () => {
             People Love to talk about</h1>
             <div className="bg-greenLight h-1 w-6 mt-4 mx-auto"></div>
 
-            <div className="flex justify-between gap-x-6 mt-20 items-center">
+            <div className="flex flex-col xl:flex-row justify-between gap-x-6 mt-20 items-center">
                 <div className="flex justify-center items-center mr-8">
                     <button className="bg-[#f4f8ff] rounded-full w-[75px] h-[75px] flex justify-center items-center">
                     <ChevronLeft className="bg-[#f4f8ff] text-grayText w-[65%] h-[65%] rounded-full mix-blend-multiply" strokeWidth={3}>

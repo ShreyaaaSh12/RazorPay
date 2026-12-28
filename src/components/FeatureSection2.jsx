@@ -46,11 +46,11 @@ function FeatureSection2(){
                         </div>
                     </div>
                     <div>
-                        <img src="/buisness-banking.png" alt="" loading='lazy' className='w-[1080px]'/>
+                        <img src="/buisness-banking.png" alt="" loading='lazy' className='w-[1080px] hidden lg:block'/>
                     </div>
                 </div>
                </div>
-                           <div className="w-full grid grid-cols-3 max-w-[1080px] mx-auto gap-5 mt-10">
+                           <div className="w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 max-w-[1080px] mx-auto gap-5 mt-10">
                 <div className="w-full min-h-[15rem] relative cursor-pointer">
                     <img src="./payment-link-icon.svg" alt="Img" className='absolute bg-lightBlue right-3 top-3 w-12 h-12 rounded-full z-[8] transition-all duration-200' />
                        <svg
@@ -119,7 +119,7 @@ function FeatureSection2(){
                 </div>
             </div>
 
-            <div className="w-full min-h-[15rem] relative cursor-pointer">
+            <div className="w-full min-h-[15rem] relative cursor-pointer ">
                     <img src="./payment-link-icon.svg" alt="Img" className='absolute bg-lightBlue right-3 top-3 w-12 h-12 rounded-full z-[8] transition-all duration-200' />
                        <svg
                       viewBox="0 0 349.32501220703125 225"

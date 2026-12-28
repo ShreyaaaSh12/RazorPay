@@ -6,7 +6,7 @@ const NewFeatures = () => {
     <div className="w-11/12 max-w-270 mx-auto pt-4 px-2">
         <img src="./feature-section1-dottedrows.png" alt="Img" loading="lazy" className="absolute w-[233px] left-[600px] -top-[6rem] z-1" />
         <img src="./feature-section1-dottedrows.png" alt="Img" loading="lazy" className="absolute w-[233px] right-[13rem] -top-[6rem] -z-10" />
-        <div className="grid grid-cols-3 gap-y-10 gap-x-4">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-y-10 gap-x-4">
             <div className=" flex items-center justify-center px-10 relative z-0">
                 <h1 className="text-4xl text-deepBlue font-extrabold font-mullish leading-[3.375rem]">New in the
                     <span className="text-lightBlue"> Razorpay </span><br></br>
